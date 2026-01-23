@@ -1,0 +1,61 @@
+# docker-compose.yml
+version: '3.8'
+
+services:
+  parking-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: smart-parking-api
+    ports:
+      - "8000:8000"
+    environment:
+      - FLASK_ENV=production
+      - SECRET_KEY=${SECRET_KEY:-change-me-in-production}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY:-change-me-in-production}
+      - PORT=8000
+      - DATA_DIRECTORY=/app/data
+      - AUTO_SAVE_ENABLED=true
+      - AUTO_SAVE_INTERVAL=300
+      - MAX_ROLLBACK_DEPTH=100
+      - BASE_RATE_PER_HOUR=5.0
+    volumes:
+      # Persist data outside container
+      - parking-data:/app/data
+      # Mount logs
+      - parking-logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - parking-network
+
+  # Optional: Nginx reverse proxy
+  nginx:
+    image: nginx:alpine
+    container_name: parking-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - parking-api
+    restart: unless-stopped
+    networks:
+      - parking-network
+
+volumes:
+  parking-data:
+    driver: local
+  parking-logs:
+    driver: local
+
+networks:
+  parking-network:
+    driver: bridge
