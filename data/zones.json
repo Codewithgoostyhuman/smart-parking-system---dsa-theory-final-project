@@ -1,0 +1,3101 @@
+{
+  "zones": [
+    {
+      "zone_id": "Z1",
+      "zone_name": "Downtown",
+      "pricing_multiplier": 2.0,
+      "parking_areas": [
+        {
+          "area_id": "A1",
+          "zone_id": "Z1",
+          "capacity": 50,
+          "slots": [
+            {
+              "slot_id": "Z1-A1-001",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-002",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-003",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-004",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-005",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-006",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-007",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-008",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-009",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-010",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-011",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-012",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-013",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-014",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-015",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-016",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-017",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-018",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-019",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-020",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-021",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-022",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-023",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-024",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-025",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-026",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-027",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-028",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-029",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-030",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-031",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-032",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-033",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-034",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-035",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-036",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-037",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-038",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-039",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-040",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-041",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-042",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-043",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-044",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-045",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-046",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-047",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-048",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-049",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A1-050",
+              "zone_id": "Z1",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            }
+          ]
+        },
+        {
+          "area_id": "A2",
+          "zone_id": "Z1",
+          "capacity": 30,
+          "slots": [
+            {
+              "slot_id": "Z1-A2-001",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-002",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-003",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-004",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-005",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-006",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-007",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-008",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-009",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-010",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-011",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-012",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-013",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-014",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-015",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-016",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-017",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-018",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-019",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-020",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-021",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-022",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-023",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-024",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-025",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-026",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-027",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-028",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-029",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z1-A2-030",
+              "zone_id": "Z1",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            }
+          ]
+        }
+      ],
+      "adjacent_zones": [
+        "Z2",
+        "Z3",
+        "Z4"
+      ],
+      "cross_zone_penalty": 1.5
+    },
+    {
+      "zone_id": "Z2",
+      "zone_name": "Airport",
+      "pricing_multiplier": 3.0,
+      "parking_areas": [
+        {
+          "area_id": "A1",
+          "zone_id": "Z2",
+          "capacity": 100,
+          "slots": [
+            {
+              "slot_id": "Z2-A1-001",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-002",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-003",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-004",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-005",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-006",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-007",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-008",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-009",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-010",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-011",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-012",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-013",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-014",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-015",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-016",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-017",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-018",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-019",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-020",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-021",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-022",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-023",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-024",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-025",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-026",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-027",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-028",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-029",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-030",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-031",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-032",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-033",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-034",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-035",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-036",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-037",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-038",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-039",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-040",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-041",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-042",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-043",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-044",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-045",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-046",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-047",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-048",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-049",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-050",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-051",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-052",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-053",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-054",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-055",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-056",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-057",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-058",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-059",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-060",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-061",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-062",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-063",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-064",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-065",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-066",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-067",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-068",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-069",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-070",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-071",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-072",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-073",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-074",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-075",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-076",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-077",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-078",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-079",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-080",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-081",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-082",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-083",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-084",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-085",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-086",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-087",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-088",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-089",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-090",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-091",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-092",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-093",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-094",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-095",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-096",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-097",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-098",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-099",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A1-100",
+              "zone_id": "Z2",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            }
+          ]
+        },
+        {
+          "area_id": "A2",
+          "zone_id": "Z2",
+          "capacity": 50,
+          "slots": [
+            {
+              "slot_id": "Z2-A2-001",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-002",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-003",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-004",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-005",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-006",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-007",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-008",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-009",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-010",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-011",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-012",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-013",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-014",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-015",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-016",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-017",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-018",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-019",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-020",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-021",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-022",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-023",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-024",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-025",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-026",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-027",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-028",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-029",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-030",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-031",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-032",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-033",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-034",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-035",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-036",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-037",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-038",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-039",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-040",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-041",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-042",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-043",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-044",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-045",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-046",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-047",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-048",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-049",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z2-A2-050",
+              "zone_id": "Z2",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            }
+          ]
+        }
+      ],
+      "adjacent_zones": [
+        "Z1"
+      ],
+      "cross_zone_penalty": 1.5
+    },
+    {
+      "zone_id": "Z3",
+      "zone_name": "Residential",
+      "pricing_multiplier": 1.0,
+      "parking_areas": [
+        {
+          "area_id": "A1",
+          "zone_id": "Z3",
+          "capacity": 40,
+          "slots": [
+            {
+              "slot_id": "Z3-A1-001",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-002",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-003",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-004",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-005",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-006",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-007",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-008",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-009",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-010",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-011",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-012",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-013",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-014",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-015",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-016",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-017",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-018",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-019",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-020",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-021",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-022",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-023",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-024",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-025",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-026",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-027",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-028",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-029",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-030",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-031",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-032",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-033",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-034",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-035",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-036",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-037",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-038",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-039",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A1-040",
+              "zone_id": "Z3",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            }
+          ]
+        },
+        {
+          "area_id": "A2",
+          "zone_id": "Z3",
+          "capacity": 25,
+          "slots": [
+            {
+              "slot_id": "Z3-A2-001",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-002",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-003",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-004",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-005",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-006",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-007",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-008",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-009",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-010",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-011",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-012",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-013",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-014",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-015",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-016",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-017",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-018",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-019",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-020",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-021",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-022",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-023",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-024",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z3-A2-025",
+              "zone_id": "Z3",
+              "area_id": "A2",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            }
+          ]
+        }
+      ],
+      "adjacent_zones": [
+        "Z1",
+        "Z4"
+      ],
+      "cross_zone_penalty": 1.5
+    },
+    {
+      "zone_id": "Z4",
+      "zone_name": "Shopping Mall",
+      "pricing_multiplier": 1.5,
+      "parking_areas": [
+        {
+          "area_id": "A1",
+          "zone_id": "Z4",
+          "capacity": 80,
+          "slots": [
+            {
+              "slot_id": "Z4-A1-001",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-002",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-003",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-004",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-005",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-006",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-007",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-008",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-009",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-010",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-011",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-012",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-013",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-014",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-015",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-016",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-017",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-018",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-019",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-020",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-021",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-022",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-023",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-024",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-025",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-026",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-027",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-028",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-029",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-030",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-031",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-032",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-033",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-034",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-035",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-036",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-037",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-038",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-039",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-040",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-041",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-042",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-043",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-044",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-045",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-046",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-047",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-048",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-049",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-050",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-051",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-052",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-053",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-054",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-055",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-056",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-057",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-058",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-059",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-060",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-061",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-062",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-063",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-064",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-065",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-066",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-067",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-068",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-069",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-070",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-071",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-072",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-073",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-074",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-075",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-076",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-077",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-078",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-079",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            },
+            {
+              "slot_id": "Z4-A1-080",
+              "zone_id": "Z4",
+              "area_id": "A1",
+              "is_available": true,
+              "current_vehicle_id": null,
+              "reservation_time": null
+            }
+          ]
+        }
+      ],
+      "adjacent_zones": [
+        "Z1",
+        "Z3"
+      ],
+      "cross_zone_penalty": 1.5
+    }
+  ]
+}
