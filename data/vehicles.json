@@ -1,0 +1,52 @@
+{
+  "vehicles": [
+    {
+      "vehicle_id": "VH001",
+      "owner_name": "John Doe",
+      "vehicle_type": "CAR",
+      "preferred_zone_id": "Z1",
+      "current_request_id": null,
+      "balance": 9999.75
+    },
+    {
+      "vehicle_id": "VH002",
+      "owner_name": "Jane Smith",
+      "vehicle_type": "CAR",
+      "preferred_zone_id": "Z2",
+      "current_request_id": null,
+      "balance": 0.0
+    },
+    {
+      "vehicle_id": "VH003",
+      "owner_name": "Bob Johnson",
+      "vehicle_type": "BIKE",
+      "preferred_zone_id": "Z3",
+      "current_request_id": null,
+      "balance": 0.0
+    },
+    {
+      "vehicle_id": "VH004",
+      "owner_name": "Alice Williams",
+      "vehicle_type": "CAR",
+      "preferred_zone_id": "Z1",
+      "current_request_id": null,
+      "balance": 0.0
+    },
+    {
+      "vehicle_id": "VH005",
+      "owner_name": "Charlie Brown",
+      "vehicle_type": "TRUCK",
+      "preferred_zone_id": "Z4",
+      "current_request_id": null,
+      "balance": 0.0
+    },
+    {
+      "vehicle_id": "VH006",
+      "owner_name": "Zeeshan Tahir",
+      "vehicle_type": "MOTORCYCLE",
+      "preferred_zone_id": "Z1",
+      "current_request_id": "REQ-1769107974-25",
+      "balance": 999.4399999999999
+    }
+  ]
+}
